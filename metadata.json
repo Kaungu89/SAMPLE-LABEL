@@ -1,0 +1,6 @@
+{
+  "name": "Sample Label Data Entry System",
+  "description": "Offline-first industrial sample label data entry, bulk generation, and A4 label printing workstation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
